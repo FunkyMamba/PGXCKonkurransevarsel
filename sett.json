@@ -328,7 +328,7 @@
    "lon": 8.444939,
    "navn": "NRW CUP 4.0 Sauerland 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "maks": 100,
     "pameldt": 0
    },
@@ -349,7 +349,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -411,7 +411,7 @@
    "lon": -119.98194881556124,
    "navn": "Ozone Chelan Open 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -432,7 +432,7 @@
    "lon": 6.981546768444171,
    "navn": "Palz-Alsace-Open 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "maks": 100,
     "pameldt": 0
    },
@@ -580,7 +580,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -601,7 +601,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -622,7 +622,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -664,7 +664,7 @@
    "lon": -119.98184105557627,
    "navn": "US Open of Paragliding 2027",
    "reg": {
-    "hentet": "2026-12-05T18:08+00:00",
+    "hentet": "2026-12-06T00:14+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -727,7 +727,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-05T18:08+00:00",
+    "maks_hentet": "2026-12-06T00:14+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -832,7 +832,7 @@
    "url": "https://civlcomps.org/event/4%C2%AA-etapa-gaucho-de-parapente-2026-sapiranga-rs"
   },
   "civl:CopaDesafioMas7": {
-   "deltakere": 62,
+   "deltakere": 63,
    "funnet": "2026-10-23T15:55+00:00",
    "id": "civl:CopaDesafioMas7",
    "kategori": "Ikke sanksjonert",
@@ -844,7 +844,7 @@
    "reg": {
     "maks": 80,
     "maks_hentet": "2026-12-05T07:59+00:00",
-    "pameldt": 62
+    "pameldt": 63
    },
    "slutt": "2027-03-14",
    "start": "2027-03-10",
@@ -852,7 +852,7 @@
    "url": "https://civlcomps.org/event/CopaDesafioMas7"
   },
   "civl:GermanOpenAlgodonales2027": {
-   "deltakere": 59,
+   "deltakere": 61,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:GermanOpenAlgodonales2027",
    "kategori": "Ikke sanksjonert",
@@ -864,7 +864,7 @@
    "reg": {
     "maks": 125,
     "maks_hentet": "2026-12-01T05:52+00:00",
-    "pameldt": 59
+    "pameldt": 61
    },
    "slutt": "2027-09-18",
    "start": "2027-09-12",
@@ -1273,7 +1273,7 @@
    "url": "https://civlcomps.org/event/dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft"
   },
   "civl:dobrca-open-2027": {
-   "deltakere": 126,
+   "deltakere": 127,
    "funnet": "2026-11-02T21:57+00:00",
    "id": "civl:dobrca-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -1286,7 +1286,7 @@
     "apnet": "2026-12-01T05:52+00:00",
     "maks": 90,
     "maks_hentet": "2026-12-01T05:52+00:00",
-    "pameldt": 126
+    "pameldt": 127
    },
    "slutt": "2027-04-18",
    "start": "2027-04-15",
@@ -1386,7 +1386,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-05T18:08+00:00",
+    "maks_hentet": "2026-12-06T00:14+00:00",
     "pameldt": 11
    },
    "slutt": "2027-01-09",
