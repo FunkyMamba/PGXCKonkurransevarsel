@@ -75,9 +75,9 @@
    "lon": 6.510620558887519,
    "navn": "38th British & Dutch Championship",
    "reg": {
-    "hentet": "2026-12-14T19:34+00:00",
+    "hentet": "2026-12-16T08:40+00:00",
     "maks": 130,
-    "pameldt": 3
+    "pameldt": 29
    },
    "slutt": "2027-09-11",
    "start": "2027-09-04",
@@ -350,9 +350,9 @@
    "navn": "NRW CUP 4.0 Sauerland 2027",
    "reg": {
     "apnet": "2026-12-06T17:58+00:00",
-    "hentet": "2026-12-14T19:34+00:00",
+    "hentet": "2026-12-16T08:40+00:00",
     "maks": 100,
-    "pameldt": 127
+    "pameldt": 130
    },
    "slutt": "2027-05-04",
    "start": "2027-05-01",
@@ -371,7 +371,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-15T15:28+00:00",
+    "hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -646,7 +646,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-15T15:28+00:00",
+    "hentet": "2026-12-16T08:40+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -667,7 +667,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-15T15:28+00:00",
+    "hentet": "2026-12-16T08:40+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -688,7 +688,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-15T15:28+00:00",
+    "hentet": "2026-12-16T08:40+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -814,7 +814,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-15T15:28+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -859,7 +859,7 @@
    "url": "https://civlcomps.org/event/2026-sky-grand-prix-in-yoshinogawa"
   },
   "civl:22th-monarca-paragliding-open-2027": {
-   "deltakere": 295,
+   "deltakere": 296,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:22th-monarca-paragliding-open-2027",
    "kategori": "Cat 2",
@@ -870,8 +870,8 @@
    "navn": "22th Monarca Paragliding Open 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
-    "pameldt": 295
+    "maks_hentet": "2026-12-16T08:40+00:00",
+    "pameldt": 296
    },
    "slutt": "2027-01-16",
    "start": "2027-01-10",
@@ -890,7 +890,7 @@
    "navn": "2nd CUP DEDALO´S - PIEDECHINCHE 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-02-19",
@@ -939,7 +939,7 @@
    "url": "https://civlcomps.org/event/4th-nrw-cup-sauerland-2027"
   },
   "civl:CopaDesafioMas7": {
-   "deltakere": 66,
+   "deltakere": 68,
    "funnet": "2026-10-23T15:55+00:00",
    "id": "civl:CopaDesafioMas7",
    "kategori": "Ikke sanksjonert",
@@ -951,7 +951,7 @@
    "reg": {
     "maks": 80,
     "maks_hentet": "2026-12-12T18:29+00:00",
-    "pameldt": 66
+    "pameldt": 68
    },
    "slutt": "2027-03-14",
    "start": "2027-03-10",
@@ -959,7 +959,7 @@
    "url": "https://civlcomps.org/event/CopaDesafioMas7"
   },
   "civl:GermanOpenAlgodonales2027": {
-   "deltakere": 119,
+   "deltakere": 121,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:GermanOpenAlgodonales2027",
    "kategori": "Ikke sanksjonert",
@@ -970,8 +970,8 @@
    "navn": "German OPEN - Sierra de Cádiz - Algodonales 2027",
    "reg": {
     "maks": 125,
-    "maks_hentet": "2026-12-08T18:43+00:00",
-    "pameldt": 119
+    "maks_hentet": "2026-12-16T08:40+00:00",
+    "pameldt": 121
    },
    "slutt": "2027-09-18",
    "start": "2027-09-12",
@@ -990,7 +990,7 @@
    "navn": "Nordic Paragliding Open Yelmo 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 191
    },
    "slutt": "2027-09-03",
@@ -1050,7 +1050,7 @@
    "navn": "Andes Open 2027 – FAI Category 2 & National Championship",
    "reg": {
     "maks": 40,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 25
    },
    "slutt": "2027-01-09",
@@ -1070,7 +1070,7 @@
    "navn": "Barberton Paragliding Open 2027",
    "reg": {
     "maks": 100,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 21
    },
    "slutt": "2027-06-19",
@@ -1110,7 +1110,7 @@
    "navn": "Bright Open 2027",
    "reg": {
     "maks": 100,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-02-19",
@@ -1150,7 +1150,7 @@
    "navn": "Campeonato de España Biplaza, Sport y Cat. B Piedrahíta 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 92
    },
    "slutt": "2027-08-07",
@@ -1170,7 +1170,7 @@
    "navn": "Campeonato de España distancia libre Zarzacapilla 2027",
    "reg": {
     "maks": 70,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 59
    },
    "slutt": "2027-06-17",
@@ -1190,7 +1190,7 @@
    "navn": "Campeonato de España de Parapente Pitolero 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 119
    },
    "slutt": "2027-07-10",
@@ -1251,7 +1251,7 @@
    "reg": {
     "apnet": "2026-10-27T01:08+00:00",
     "maks": 80,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 20
    },
    "slutt": "2027-10-16",
@@ -1291,7 +1291,7 @@
    "navn": "Copa de las Americas Roldanillo 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-02-11",
@@ -1331,7 +1331,7 @@
    "navn": "Copa Niviuk 2027 IV Edition",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-02-03",
@@ -1351,7 +1351,7 @@
    "navn": "Corryong PG Open 2027",
    "reg": {
     "maks": 85,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-02-27",
@@ -1391,7 +1391,7 @@
    "navn": "Corryong Sports Cup 2027",
    "reg": {
     "maks": 85,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-03-20",
@@ -1420,7 +1420,7 @@
    "url": "https://civlcomps.org/event/desant-na-drvar-2027"
   },
   "civl:dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft": {
-   "deltakere": 163,
+   "deltakere": 164,
    "funnet": "2026-12-04T22:35+00:00",
    "id": "civl:dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft",
    "kategori": "Ikke sanksjonert",
@@ -1433,7 +1433,7 @@
     "apnet": "2026-12-08T18:43+00:00",
     "maks": 110,
     "maks_hentet": "2026-12-12T02:34+00:00",
-    "pameldt": 163
+    "pameldt": 164
    },
    "slutt": "2027-08-24",
    "start": "2027-08-21",
@@ -1453,7 +1453,7 @@
    "reg": {
     "apnet": "2026-12-01T05:52+00:00",
     "maks": 90,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 161
    },
    "slutt": "2027-04-18",
@@ -1482,7 +1482,7 @@
    "url": "https://civlcomps.org/event/final-stage-of-the-2026-southern-brazilian-championship-jara"
   },
   "civl:flymaster-open-2027": {
-   "deltakere": 174,
+   "deltakere": 177,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:flymaster-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -1493,8 +1493,8 @@
    "navn": "Flymaster Open - Croatian, Macedonian & Serbian Nationals 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
-    "pameldt": 174
+    "maks_hentet": "2026-12-16T08:40+00:00",
+    "pameldt": 177
    },
    "slutt": "2027-07-17",
    "start": "2027-07-11",
@@ -1522,7 +1522,7 @@
    "url": "https://civlcomps.org/event/flymaster-xc-challenge-2027"
   },
   "civl:german-flatlands-paragliding-2027": {
-   "deltakere": 18,
+   "deltakere": 20,
    "funnet": "2026-11-09T10:15+00:00",
    "id": "civl:german-flatlands-paragliding-2027",
    "kategori": "Cat 2",
@@ -1535,7 +1535,7 @@
     "apnet": "2026-12-14T01:04+00:00",
     "maks": 60,
     "maks_hentet": "2026-12-10T14:34+00:00",
-    "pameldt": 18
+    "pameldt": 20
    },
    "slutt": "2027-08-06",
    "start": "2027-08-02",
@@ -1554,7 +1554,7 @@
    "navn": "Gin Performance 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 63
    },
    "slutt": "2027-08-21",
@@ -1575,7 +1575,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-15T15:28+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 12
    },
    "slutt": "2027-01-09",
@@ -1635,7 +1635,7 @@
    "navn": "Jerai International Paragliding XC Championship 2027 - CANCELLED",
    "reg": {
     "maks": 80,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 47
    },
    "slutt": "2027-01-31",
@@ -1655,7 +1655,7 @@
    "navn": "3rd FAI Junior World Paragliding Championships",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2028-05-22",
@@ -1804,7 +1804,7 @@
    "url": "https://civlcomps.org/event/latvian-xc-cup-2027-6th-stage"
   },
   "civl:level-up-open-2027": {
-   "deltakere": null,
+   "deltakere": 100,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:level-up-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -1814,9 +1814,10 @@
    "lon": 5.9581089,
    "navn": "Level Up Open 2027",
    "reg": {
+    "apnet": "2026-12-16T08:40+00:00",
     "maks": 96,
-    "maks_hentet": "2026-12-08T18:43+00:00",
-    "pameldt": 0
+    "maks_hentet": "2026-12-16T08:40+00:00",
+    "pameldt": 100
    },
    "slutt": "2027-05-28",
    "start": "2027-05-22",
@@ -1835,7 +1836,7 @@
    "navn": "Liga Nacional Boi 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 144
    },
    "slutt": "2027-05-16",
@@ -1844,7 +1845,7 @@
    "url": "https://civlcomps.org/event/liga-nacional-boi-2027"
   },
   "civl:liga-nacional-huescar-2027": {
-   "deltakere": 105,
+   "deltakere": 106,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:liga-nacional-huescar-2027",
    "kategori": "Ikke sanksjonert",
@@ -1855,8 +1856,8 @@
    "navn": "Liga Nacional Huéscar 2027",
    "reg": {
     "maks": 100,
-    "maks_hentet": "2026-12-08T18:43+00:00",
-    "pameldt": 105
+    "maks_hentet": "2026-12-16T08:40+00:00",
+    "pameldt": 106
    },
    "slutt": "2027-06-06",
    "start": "2027-06-02",
@@ -1875,7 +1876,7 @@
    "navn": "Liga Nacional Tenerife 2027",
    "reg": {
     "maks": 122,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 94
    },
    "slutt": "2027-12-08",
@@ -1915,7 +1916,7 @@
    "navn": "Mosel Trophy 2027",
    "reg": {
     "maks": 85,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-05-09",
@@ -1975,7 +1976,7 @@
    "navn": "Paragliding World Cup Asian Tour India Panchgani 2027 (2026 Season)",
    "reg": {
     "maks": 125,
-    "maks_hentet": "2026-12-09T05:54+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-02-12",
@@ -1995,7 +1996,7 @@
    "navn": "19th FAI European Paragliding Championships",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2028-08-04",
@@ -2015,7 +2016,7 @@
    "navn": "8th FAI Pan American Paragliding Championships",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2028-11-19",
@@ -2035,7 +2036,7 @@
    "navn": "20th FAI World Paragliding Championships",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 1
    },
    "slutt": "2027-08-07",
@@ -2111,7 +2112,7 @@
    "navn": "PRIMERA VALIDA NACIONAL OPEN ROLDANILLO 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-01-26",
@@ -2132,7 +2133,7 @@
    "reg": {
     "apnet": "2026-11-25T08:47+00:00",
     "maks": 70,
-    "maks_hentet": "2026-12-09T05:54+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 30
    },
    "slutt": "2027-07-04",
@@ -2192,7 +2193,7 @@
    "navn": "Sicily open",
    "reg": {
     "maks": 120,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 388
    },
    "slutt": "2027-11-01",
@@ -2221,7 +2222,7 @@
    "url": "https://civlcomps.org/event/srs-advance-edition-2026-tapalpa-mexico"
   },
   "civl:staufen-cup-2027": {
-   "deltakere": 259,
+   "deltakere": 262,
    "funnet": "2026-10-26T14:58+00:00",
    "id": "civl:staufen-cup-2027",
    "kategori": "Cat 2",
@@ -2232,8 +2233,8 @@
    "navn": "Staufen Cup 2027",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
-    "pameldt": 259
+    "maks_hentet": "2026-12-16T08:40+00:00",
+    "pameldt": 262
    },
    "slutt": "2027-04-11",
    "start": "2027-04-08",
@@ -2252,7 +2253,7 @@
    "navn": "Tenerife XPO 2027",
    "reg": {
     "maks": 122,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 96
    },
    "slutt": "2027-12-14",
@@ -2281,7 +2282,7 @@
    "url": "https://civlcomps.org/event/test-event-of-4th-fai-asian-oceanic-paragliding-championship"
   },
   "civl:test-event-of-the-3rd-fai-junior-world-paragliding-champions": {
-   "deltakere": 228,
+   "deltakere": 234,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:test-event-of-the-3rd-fai-junior-world-paragliding-champions",
    "kategori": "Cat 2",
@@ -2292,8 +2293,8 @@
    "navn": "Test event of the 3rd FAI Junior World Paragliding Championships OPEN Jaén Paraíso Interior Pre-PWC",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
-    "pameldt": 228
+    "maks_hentet": "2026-12-16T08:40+00:00",
+    "pameldt": 234
    },
    "slutt": "2027-04-30",
    "start": "2027-04-26",
@@ -2313,7 +2314,7 @@
    "reg": {
     "apnet": "2026-10-20T18:59+00:00",
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 142
    },
    "slutt": "2027-07-18",
@@ -2333,7 +2334,7 @@
    "navn": "Test event of the 8th FAI Pan American Paragliding Championships",
    "reg": {
     "maks": 130,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-11-13",
@@ -2342,7 +2343,7 @@
    "url": "https://civlcomps.org/event/test-pg-panam-2028"
   },
   "civl:tribalj-open-2027": {
-   "deltakere": 15,
+   "deltakere": 16,
    "funnet": "2026-11-12T19:16+00:00",
    "id": "civl:tribalj-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -2355,7 +2356,7 @@
     "apnet": "2026-12-08T04:27+00:00",
     "maks": 60,
     "maks_hentet": "2026-12-11T07:39+00:00",
-    "pameldt": 15
+    "pameldt": 16
    },
    "slutt": "2027-09-05",
    "start": "2027-09-03",
@@ -2374,7 +2375,7 @@
    "navn": "Vipava Valley Open 2027",
    "reg": {
     "maks": 120,
-    "maks_hentet": "2026-12-08T18:43+00:00",
+    "maks_hentet": "2026-12-16T08:40+00:00",
     "pameldt": 0
    },
    "slutt": "2027-03-14",
