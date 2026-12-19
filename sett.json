@@ -96,7 +96,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-18T19:50+00:00",
+    "hentet": "2026-12-19T00:38+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -392,7 +392,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-18T19:50+00:00",
+    "hentet": "2026-12-19T00:38+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -667,7 +667,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-18T19:50+00:00",
+    "hentet": "2026-12-19T00:38+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -688,7 +688,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-18T19:50+00:00",
+    "hentet": "2026-12-19T00:38+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -709,7 +709,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-18T19:50+00:00",
+    "hentet": "2026-12-19T00:38+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -835,7 +835,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-18T19:50+00:00",
+    "maks_hentet": "2026-12-19T00:38+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -1462,7 +1462,7 @@
    "url": "https://civlcomps.org/event/dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft"
   },
   "civl:dobrca-open-2027": {
-   "deltakere": 179,
+   "deltakere": 180,
    "funnet": "2026-11-02T21:57+00:00",
    "id": "civl:dobrca-open-2027",
    "kategori": "Cat 2",
@@ -1475,7 +1475,7 @@
     "apnet": "2026-12-01T05:52+00:00",
     "maks": 90,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 179
+    "pameldt": 180
    },
    "slutt": "2027-04-18",
    "start": "2027-04-15",
@@ -1503,7 +1503,7 @@
    "url": "https://civlcomps.org/event/final-stage-of-the-2026-southern-brazilian-championship-jara"
   },
   "civl:flymaster-open-2027": {
-   "deltakere": 182,
+   "deltakere": 183,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:flymaster-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -1515,7 +1515,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 182
+    "pameldt": 183
    },
    "slutt": "2027-07-17",
    "start": "2027-07-11",
@@ -1596,7 +1596,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-18T19:50+00:00",
+    "maks_hentet": "2026-12-19T00:38+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -1825,7 +1825,7 @@
    "url": "https://civlcomps.org/event/latvian-xc-cup-2027-6th-stage"
   },
   "civl:level-up-open-2027": {
-   "deltakere": 130,
+   "deltakere": 131,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:level-up-open-2027",
    "kategori": "Cat 2",
@@ -1838,7 +1838,7 @@
     "apnet": "2026-12-16T08:40+00:00",
     "maks": 96,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 130
+    "pameldt": 131
    },
    "slutt": "2027-05-28",
    "start": "2027-05-22",
@@ -2485,7 +2485,7 @@
    "url": "https://civlcomps.org/event/vipava-valley-open-2027"
   },
   "civl:vrsac-open-2027": {
-   "deltakere": 43,
+   "deltakere": 44,
    "funnet": "2026-11-21T11:20+00:00",
    "id": "civl:vrsac-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -2497,7 +2497,7 @@
    "reg": {
     "maks": 80,
     "maks_hentet": "2026-12-12T18:29+00:00",
-    "pameldt": 43
+    "pameldt": 44
    },
    "slutt": "2027-06-06",
    "start": "2027-06-03",
