@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-19T21:27+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-19T21:27+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-19T21:27+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -709,7 +709,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-19T21:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -730,7 +730,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-19T21:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -751,7 +751,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-19T21:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -877,7 +877,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-19T17:10+00:00",
+    "maks_hentet": "2026-12-19T21:27+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -1002,7 +1002,7 @@
    "url": "https://civlcomps.org/event/4th-nrw-cup-sauerland-2027"
   },
   "civl:CopaDesafioMas7": {
-   "deltakere": 69,
+   "deltakere": 70,
    "funnet": "2026-10-23T15:55+00:00",
    "id": "civl:CopaDesafioMas7",
    "kategori": "Ikke sanksjonert",
@@ -1013,8 +1013,8 @@
    "navn": "+ 7 Campeonato Argentino de Parapente",
    "reg": {
     "maks": 80,
-    "maks_hentet": "2026-12-12T18:29+00:00",
-    "pameldt": 69
+    "maks_hentet": "2026-12-19T21:27+00:00",
+    "pameldt": 70
    },
    "slutt": "2027-03-14",
    "start": "2027-03-10",
@@ -1483,7 +1483,7 @@
    "url": "https://civlcomps.org/event/desant-na-drvar-2027"
   },
   "civl:dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft": {
-   "deltakere": 181,
+   "deltakere": 182,
    "funnet": "2026-12-04T22:35+00:00",
    "id": "civl:dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft",
    "kategori": "Ikke sanksjonert",
@@ -1496,7 +1496,7 @@
     "apnet": "2026-12-08T18:43+00:00",
     "maks": 110,
     "maks_hentet": "2026-12-19T09:23+00:00",
-    "pameldt": 181
+    "pameldt": 182
    },
    "slutt": "2027-08-24",
    "start": "2027-08-21",
@@ -1585,7 +1585,7 @@
    "url": "https://civlcomps.org/event/flymaster-xc-challenge-2027"
   },
   "civl:german-flatlands-paragliding-2027": {
-   "deltakere": 27,
+   "deltakere": 30,
    "funnet": "2026-11-09T10:15+00:00",
    "id": "civl:german-flatlands-paragliding-2027",
    "kategori": "Cat 2",
@@ -1598,7 +1598,7 @@
     "apnet": "2026-12-14T01:04+00:00",
     "maks": 60,
     "maks_hentet": "2026-12-17T17:57+00:00",
-    "pameldt": 27
+    "pameldt": 30
    },
    "slutt": "2027-08-06",
    "start": "2027-08-02",
@@ -1638,7 +1638,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-19T17:10+00:00",
+    "maks_hentet": "2026-12-19T21:27+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -1867,7 +1867,7 @@
    "url": "https://civlcomps.org/event/latvian-xc-cup-2027-6th-stage"
   },
   "civl:level-up-open-2027": {
-   "deltakere": 137,
+   "deltakere": 138,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:level-up-open-2027",
    "kategori": "Cat 2",
@@ -1880,7 +1880,7 @@
     "apnet": "2026-12-16T08:40+00:00",
     "maks": 96,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 137
+    "pameldt": 138
    },
    "slutt": "2027-05-28",
    "start": "2027-05-22",
@@ -1928,7 +1928,7 @@
    "url": "https://civlcomps.org/event/liga-nacional-huescar-2027"
   },
   "civl:liga-nacional-tenerife-2027": {
-   "deltakere": 99,
+   "deltakere": 100,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:liga-nacional-tenerife-2027",
    "kategori": "Ikke sanksjonert",
@@ -1940,7 +1940,7 @@
    "reg": {
     "maks": 122,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 99
+    "pameldt": 100
    },
    "slutt": "2027-12-08",
    "start": "2027-12-04",
@@ -2325,7 +2325,7 @@
    "url": "https://civlcomps.org/event/srs-advance-edition-2026-tapalpa-mexico"
   },
   "civl:staufen-cup-2027": {
-   "deltakere": 267,
+   "deltakere": 268,
    "funnet": "2026-10-26T14:58+00:00",
    "id": "civl:staufen-cup-2027",
    "kategori": "Cat 2",
@@ -2337,7 +2337,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 267
+    "pameldt": 268
    },
    "slutt": "2027-04-11",
    "start": "2027-04-08",
@@ -2345,7 +2345,7 @@
    "url": "https://civlcomps.org/event/staufen-cup-2027"
   },
   "civl:tenerife-xpo-2027": {
-   "deltakere": 104,
+   "deltakere": 105,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:tenerife-xpo-2027",
    "kategori": "Ikke sanksjonert",
@@ -2357,7 +2357,7 @@
    "reg": {
     "maks": 122,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 104
+    "pameldt": 105
    },
    "slutt": "2027-12-14",
    "start": "2027-12-10",
@@ -2405,7 +2405,7 @@
    "url": "https://civlcomps.org/event/test-event-of-the-3rd-fai-junior-world-paragliding-champions"
   },
   "civl:test-pg-euro-2028": {
-   "deltakere": 147,
+   "deltakere": 148,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:test-pg-euro-2028",
    "kategori": "Cat 2",
@@ -2418,7 +2418,7 @@
     "apnet": "2026-10-20T18:59+00:00",
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 147
+    "pameldt": 148
    },
    "slutt": "2027-07-18",
    "start": "2027-07-11",
@@ -2527,7 +2527,7 @@
    "url": "https://civlcomps.org/event/vipava-valley-open-2027"
   },
   "civl:vrsac-open-2027": {
-   "deltakere": 44,
+   "deltakere": 45,
    "funnet": "2026-11-21T11:20+00:00",
    "id": "civl:vrsac-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -2538,8 +2538,8 @@
    "navn": "Vrsac Open 2027",
    "reg": {
     "maks": 80,
-    "maks_hentet": "2026-12-12T18:29+00:00",
-    "pameldt": 44
+    "maks_hentet": "2026-12-19T21:27+00:00",
+    "pameldt": 45
    },
    "slutt": "2027-06-06",
    "start": "2027-06-03",
