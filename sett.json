@@ -16,7 +16,7 @@
    "lon": -76.19440107969102,
    "navn": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
     "pameldt": 76
    },
@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-20T12:34+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -75,7 +75,7 @@
    "lon": -75.82795264916719,
    "navn": "Andes Tour Hike and fly Challenge",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 80,
     "pameldt": 57
    },
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-20T12:34+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -138,9 +138,9 @@
    "lon": null,
    "navn": "Bright Open 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 100,
-    "pameldt": 111
+    "pameldt": 112
    },
    "slutt": "2027-02-19",
    "start": "2027-02-13",
@@ -159,9 +159,9 @@
    "lon": 13.695657814574641,
    "navn": "7th British & Irish Sports Trophy",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
-    "pameldt": 148
+    "pameldt": 152
    },
    "slutt": "2027-06-18",
    "start": "2027-06-12",
@@ -180,7 +180,7 @@
    "lon": 73.804221,
    "navn": "8th British Winter Open",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
     "pameldt": 164
    },
@@ -201,9 +201,9 @@
    "lon": -76.15461811423302,
    "navn": "Copa Niviuk 2027 IV edición",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 130,
-    "pameldt": 252
+    "pameldt": 250
    },
    "slutt": "2027-02-03",
    "start": "2027-01-27",
@@ -222,9 +222,9 @@
    "lon": null,
    "navn": "Copa de las Americas Roldanillo 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 130,
-    "pameldt": 237
+    "pameldt": 238
    },
    "slutt": "2027-02-11",
    "start": "2027-02-04",
@@ -243,7 +243,7 @@
    "lon": null,
    "navn": "Corryong PG Open 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 85,
     "pameldt": 104
    },
@@ -264,7 +264,7 @@
    "lon": null,
    "navn": "Corryong Sports Cup 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 85,
     "pameldt": 94
    },
@@ -306,9 +306,9 @@
    "lon": 13.112792670726785,
    "navn": "7th Freedom & Lithuanian Open 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
-    "pameldt": 4
+    "pameldt": 18
    },
    "slutt": "2027-05-01",
    "start": "2027-04-25",
@@ -327,7 +327,7 @@
    "lon": -4.828471618593692,
    "navn": "Glencoe Scottish National 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 30,
     "pameldt": 18
    },
@@ -348,7 +348,7 @@
    "lon": 150.65170711000903,
    "navn": "Manilla Pg Sports TDD 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 80,
     "pameldt": 25
    },
@@ -370,9 +370,9 @@
    "navn": "Mosel Trophy 2027",
    "reg": {
     "apnet": "2026-12-04T04:30+00:00",
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 80,
-    "pameldt": 164
+    "pameldt": 165
    },
    "slutt": "2027-05-09",
    "start": "2027-05-06",
@@ -391,9 +391,9 @@
    "lon": 13.695654474000984,
    "navn": "11th Naviter Open 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 110,
-    "pameldt": 365
+    "pameldt": 367
    },
    "slutt": "2027-06-11",
    "start": "2027-06-05",
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-20T12:34+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -454,7 +454,7 @@
    "lon": -83.65731657434405,
    "navn": "Open Paragliding Costa Rica 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 67,
     "pameldt": 13
    },
@@ -475,9 +475,9 @@
    "lon": null,
    "navn": "PRIMERA VALIDA NACIONAL OPEN ROLDANILLO 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 130,
-    "pameldt": 219
+    "pameldt": 218
    },
    "slutt": "2027-01-26",
    "start": "2027-01-19",
@@ -497,9 +497,9 @@
    "navn": "Ozone Chelan Open 2027",
    "reg": {
     "apnet": "2026-12-11T07:39+00:00",
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 130,
-    "pameldt": 125
+    "pameldt": 130
    },
    "slutt": "2027-06-18",
    "start": "2027-06-13",
@@ -519,9 +519,9 @@
    "navn": "Palz-Alsace-Open 2027",
    "reg": {
     "apnet": "2026-12-15T15:28+00:00",
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 100,
-    "pameldt": 106
+    "pameldt": 110
    },
    "slutt": "2027-08-01",
    "start": "2027-07-28",
@@ -561,7 +561,7 @@
    "lon": null,
    "navn": "Open distance challenge Apia 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 80,
     "pameldt": 13
    },
@@ -582,9 +582,9 @@
    "lon": 9.936618804931642,
    "navn": "Rhön Open 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 80,
-    "pameldt": 82
+    "pameldt": 84
    },
    "slutt": "2027-05-30",
    "start": "2027-05-27",
@@ -603,9 +603,9 @@
    "lon": -71.47141814231874,
    "navn": "Rosa del Piedemonte Andino 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 60,
-    "pameldt": 14
+    "pameldt": 15
    },
    "slutt": "2027-01-25",
    "start": "2027-01-19",
@@ -688,9 +688,9 @@
    "lon": 13.710576350886624,
    "navn": "SRS Slovenia 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
-    "pameldt": 320
+    "pameldt": 319
    },
    "slutt": "2027-03-21",
    "start": "2027-03-15",
@@ -709,7 +709,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-20T12:34+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -730,7 +730,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-20T12:34+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -751,7 +751,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-20T12:34+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -772,9 +772,9 @@
    "lon": 13.112765,
    "navn": "1st SRS World Sports Final",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 130,
-    "pameldt": 318
+    "pameldt": 319
    },
    "slutt": "2027-07-24",
    "start": "2027-07-17",
@@ -794,9 +794,9 @@
    "navn": "US Open of Paragliding 2027",
    "reg": {
     "apnet": "2026-12-11T07:39+00:00",
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 130,
-    "pameldt": 124
+    "pameldt": 128
    },
    "slutt": "2027-06-26",
    "start": "2027-06-20",
@@ -815,7 +815,7 @@
    "lon": 13.710572531849618,
    "navn": "Vipava Valley Open 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 120,
     "pameldt": 341
    },
@@ -836,9 +836,9 @@
    "lon": -4.825649855439416,
    "navn": "X-Scotia Hike and Fly 2027",
    "reg": {
-    "hentet": "2026-12-19T17:10+00:00",
+    "hentet": "2026-12-20T19:23+00:00",
     "maks": 30,
-    "pameldt": 22
+    "pameldt": 23
    },
    "slutt": "2027-05-02",
    "start": "2027-05-01",
@@ -877,7 +877,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-20T12:34+00:00",
+    "maks_hentet": "2026-12-20T19:23+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -1042,7 +1042,7 @@
    "url": "https://civlcomps.org/event/GermanOpenAlgodonales2027"
   },
   "civl:Nordic-paragliding-open-yelmo-2027": {
-   "deltakere": 195,
+   "deltakere": 196,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:Nordic-paragliding-open-yelmo-2027",
    "kategori": "Ikke sanksjonert",
@@ -1054,7 +1054,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 195
+    "pameldt": 196
    },
    "slutt": "2027-09-03",
    "start": "2027-08-28",
@@ -1202,7 +1202,7 @@
    "url": "https://civlcomps.org/event/calaca-fest-2026"
   },
   "civl:campeonato-de-espana-biplaza-sport-y-B-2027": {
-   "deltakere": 95,
+   "deltakere": 96,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:campeonato-de-espana-biplaza-sport-y-B-2027",
    "kategori": "Ikke sanksjonert",
@@ -1214,7 +1214,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 95
+    "pameldt": 96
    },
    "slutt": "2027-08-07",
    "start": "2027-08-01",
@@ -1222,7 +1222,7 @@
    "url": "https://civlcomps.org/event/campeonato-de-espana-biplaza-sport-y-B-2027"
   },
   "civl:campeonato-de-espana-distancia-libre-zarzacapilla-2027": {
-   "deltakere": 62,
+   "deltakere": 63,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:campeonato-de-espana-distancia-libre-zarzacapilla-2027",
    "kategori": "Ikke sanksjonert",
@@ -1234,7 +1234,7 @@
    "reg": {
     "maks": 70,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 62
+    "pameldt": 63
    },
    "slutt": "2027-06-17",
    "start": "2027-06-13",
@@ -1242,7 +1242,7 @@
    "url": "https://civlcomps.org/event/campeonato-de-espana-distancia-libre-zarzacapilla-2027"
   },
   "civl:campeonato-de-espana-parapente-2027": {
-   "deltakere": 123,
+   "deltakere": 126,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:campeonato-de-espana-parapente-2027",
    "kategori": "Ikke sanksjonert",
@@ -1254,7 +1254,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 123
+    "pameldt": 126
    },
    "slutt": "2027-07-10",
    "start": "2027-07-03",
@@ -1504,7 +1504,7 @@
    "url": "https://civlcomps.org/event/dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft"
   },
   "civl:dobrca-open-2027": {
-   "deltakere": 183,
+   "deltakere": 185,
    "funnet": "2026-11-02T21:57+00:00",
    "id": "civl:dobrca-open-2027",
    "kategori": "Cat 2",
@@ -1517,7 +1517,7 @@
     "apnet": "2026-12-01T05:52+00:00",
     "maks": 90,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 183
+    "pameldt": 185
    },
    "slutt": "2027-04-18",
    "start": "2027-04-15",
@@ -1638,7 +1638,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-20T12:34+00:00",
+    "maks_hentet": "2026-12-20T19:23+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -1867,7 +1867,7 @@
    "url": "https://civlcomps.org/event/latvian-xc-cup-2027-6th-stage"
   },
   "civl:level-up-open-2027": {
-   "deltakere": 139,
+   "deltakere": 143,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:level-up-open-2027",
    "kategori": "Cat 2",
@@ -1880,7 +1880,7 @@
     "apnet": "2026-12-16T08:40+00:00",
     "maks": 96,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 139
+    "pameldt": 143
    },
    "slutt": "2027-05-28",
    "start": "2027-05-22",
@@ -1888,7 +1888,7 @@
    "url": "https://civlcomps.org/event/level-up-open-2027"
   },
   "civl:liga-nacional-boi-2027": {
-   "deltakere": 147,
+   "deltakere": 149,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:liga-nacional-boi-2027",
    "kategori": "Ikke sanksjonert",
@@ -1900,7 +1900,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 147
+    "pameldt": 149
    },
    "slutt": "2027-05-16",
    "start": "2027-05-12",
@@ -1908,7 +1908,7 @@
    "url": "https://civlcomps.org/event/liga-nacional-boi-2027"
   },
   "civl:liga-nacional-huescar-2027": {
-   "deltakere": 109,
+   "deltakere": 111,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:liga-nacional-huescar-2027",
    "kategori": "Ikke sanksjonert",
@@ -1920,7 +1920,7 @@
    "reg": {
     "maks": 100,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 109
+    "pameldt": 111
    },
    "slutt": "2027-06-06",
    "start": "2027-06-02",
@@ -2325,7 +2325,7 @@
    "url": "https://civlcomps.org/event/srs-advance-edition-2026-tapalpa-mexico"
   },
   "civl:staufen-cup-2027": {
-   "deltakere": 268,
+   "deltakere": 270,
    "funnet": "2026-10-26T14:58+00:00",
    "id": "civl:staufen-cup-2027",
    "kategori": "Cat 2",
@@ -2337,7 +2337,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 268
+    "pameldt": 270
    },
    "slutt": "2027-04-11",
    "start": "2027-04-08",
@@ -2405,7 +2405,7 @@
    "url": "https://civlcomps.org/event/test-event-of-the-3rd-fai-junior-world-paragliding-champions"
   },
   "civl:test-pg-euro-2028": {
-   "deltakere": 148,
+   "deltakere": 150,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:test-pg-euro-2028",
    "kategori": "Cat 2",
@@ -2418,7 +2418,7 @@
     "apnet": "2026-10-20T18:59+00:00",
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 148
+    "pameldt": 150
    },
    "slutt": "2027-07-18",
    "start": "2027-07-11",
