@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-19T21:27+00:00",
+    "hentet": "2026-12-20T05:15+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-19T21:27+00:00",
+    "hentet": "2026-12-20T05:15+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-19T21:27+00:00",
+    "hentet": "2026-12-20T05:15+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -709,7 +709,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-19T21:27+00:00",
+    "hentet": "2026-12-20T05:15+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -730,7 +730,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-19T21:27+00:00",
+    "hentet": "2026-12-20T05:15+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -751,7 +751,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-19T21:27+00:00",
+    "hentet": "2026-12-20T05:15+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -877,7 +877,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-19T21:27+00:00",
+    "maks_hentet": "2026-12-20T05:15+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -1638,7 +1638,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-19T21:27+00:00",
+    "maks_hentet": "2026-12-20T05:15+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
