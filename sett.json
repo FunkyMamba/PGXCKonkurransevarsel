@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -709,7 +709,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -730,7 +730,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -751,7 +751,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -793,7 +793,7 @@
    "lon": 8.5593315,
    "navn": "Swiss Cup Flex 1_2027",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -814,7 +814,7 @@
    "lon": 8.5593315,
    "navn": "Swiss League Open Flex 1_2027",
    "reg": {
-    "hentet": "2026-12-22T19:25+00:00",
+    "hentet": "2026-12-23T01:27+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -919,7 +919,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-22T19:25+00:00",
+    "maks_hentet": "2026-12-23T01:27+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -975,7 +975,7 @@
    "navn": "2027 SKY GRAND PRIX in ASHIO",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-22T19:25+00:00",
+    "maks_hentet": "2026-12-23T01:27+00:00",
     "pameldt": 0
    },
    "slutt": "2027-03-22",
@@ -1084,7 +1084,7 @@
    "url": "https://civlcomps.org/event/CopaDesafioMas7"
   },
   "civl:GermanOpenAlgodonales2027": {
-   "deltakere": 146,
+   "deltakere": 147,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:GermanOpenAlgodonales2027",
    "kategori": "Ikke sanksjonert",
@@ -1096,7 +1096,7 @@
    "reg": {
     "maks": 125,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 146
+    "pameldt": 147
    },
    "slutt": "2027-09-18",
    "start": "2027-09-12",
@@ -1104,7 +1104,7 @@
    "url": "https://civlcomps.org/event/GermanOpenAlgodonales2027"
   },
   "civl:Nordic-paragliding-open-yelmo-2027": {
-   "deltakere": 196,
+   "deltakere": 198,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:Nordic-paragliding-open-yelmo-2027",
    "kategori": "Ikke sanksjonert",
@@ -1116,7 +1116,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 196
+    "pameldt": 198
    },
    "slutt": "2027-09-03",
    "start": "2027-08-28",
@@ -1565,7 +1565,7 @@
    "url": "https://civlcomps.org/event/desant-na-drvar-2027"
   },
   "civl:dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft": {
-   "deltakere": 187,
+   "deltakere": 188,
    "funnet": "2026-12-04T22:35+00:00",
    "id": "civl:dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft",
    "kategori": "Ikke sanksjonert",
@@ -1578,7 +1578,7 @@
     "apnet": "2026-12-08T18:43+00:00",
     "maks": 110,
     "maks_hentet": "2026-12-19T09:23+00:00",
-    "pameldt": 187
+    "pameldt": 188
    },
    "slutt": "2027-08-24",
    "start": "2027-08-21",
@@ -1627,7 +1627,7 @@
    "url": "https://civlcomps.org/event/final-stage-of-the-2026-southern-brazilian-championship-jara"
   },
   "civl:flymaster-open-2027": {
-   "deltakere": 187,
+   "deltakere": 188,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:flymaster-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -1639,7 +1639,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 187
+    "pameldt": 188
    },
    "slutt": "2027-07-17",
    "start": "2027-07-11",
@@ -1720,7 +1720,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-22T19:25+00:00",
+    "maks_hentet": "2026-12-23T01:27+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -2081,7 +2081,7 @@
    "navn": "New Zealand Paragliding Open 2027",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-22T19:25+00:00",
+    "maks_hentet": "2026-12-23T01:27+00:00",
     "pameldt": 0
    },
    "slutt": "2027-03-13",
@@ -2528,7 +2528,7 @@
    "url": "https://civlcomps.org/event/test-pg-euro-2028"
   },
   "civl:test-pg-panam-2028": {
-   "deltakere": 9,
+   "deltakere": 15,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:test-pg-panam-2028",
    "kategori": "Ikke sanksjonert",
@@ -2541,7 +2541,7 @@
     "apnet": "2026-12-22T19:25+00:00",
     "maks": 130,
     "maks_hentet": "2026-12-16T08:40+00:00",
-    "pameldt": 9
+    "pameldt": 15
    },
    "slutt": "2027-11-13",
    "start": "2027-11-06",
