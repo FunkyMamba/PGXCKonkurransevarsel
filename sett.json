@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -709,7 +709,7 @@
    "lon": null,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -730,7 +730,7 @@
    "lon": null,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -751,7 +751,7 @@
    "lon": null,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -793,7 +793,7 @@
    "lon": 8.5593315,
    "navn": "Swiss Cup Flex 1_2027",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -814,7 +814,7 @@
    "lon": 8.5593315,
    "navn": "Swiss League Open Flex 1_2027",
    "reg": {
-    "hentet": "2026-12-24T18:54+00:00",
+    "hentet": "2026-12-25T01:25+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -919,7 +919,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-24T18:54+00:00",
+    "maks_hentet": "2026-12-25T01:25+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -975,7 +975,7 @@
    "navn": "2027 SKY GRAND PRIX in ASHIO",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-24T18:54+00:00",
+    "maks_hentet": "2026-12-25T01:25+00:00",
     "pameldt": 0
    },
    "slutt": "2027-03-22",
@@ -1740,7 +1740,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-24T18:54+00:00",
+    "maks_hentet": "2026-12-25T01:25+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -1969,7 +1969,7 @@
    "url": "https://civlcomps.org/event/latvian-xc-cup-2027-6th-stage"
   },
   "civl:level-up-open-2027": {
-   "deltakere": 160,
+   "deltakere": 161,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:level-up-open-2027",
    "kategori": "Cat 2",
@@ -1982,7 +1982,7 @@
     "apnet": "2026-12-16T08:40+00:00",
     "maks": 96,
     "maks_hentet": "2026-12-23T10:22+00:00",
-    "pameldt": 160
+    "pameldt": 161
    },
    "slutt": "2027-05-28",
    "start": "2027-05-22",
@@ -2090,7 +2090,7 @@
    "url": "https://civlcomps.org/event/mosel-trophy-2027"
   },
   "civl:new-zealand-paragliding-open-2027": {
-   "deltakere": 3,
+   "deltakere": 4,
    "funnet": "2026-12-21T00:29+00:00",
    "id": "civl:new-zealand-paragliding-open-2027",
    "kategori": "Cat 2",
@@ -2103,7 +2103,7 @@
     "apnet": "2026-12-24T01:33+00:00",
     "maks": 80,
     "maks_hentet": "2026-12-23T19:06+00:00",
-    "pameldt": 3
+    "pameldt": 4
    },
    "slutt": "2027-03-13",
    "start": "2027-03-06",
@@ -2549,7 +2549,7 @@
    "url": "https://civlcomps.org/event/test-pg-euro-2028"
   },
   "civl:test-pg-panam-2028": {
-   "deltakere": 30,
+   "deltakere": 31,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:test-pg-panam-2028",
    "kategori": "Ikke sanksjonert",
@@ -2562,7 +2562,7 @@
     "apnet": "2026-12-22T19:25+00:00",
     "maks": 130,
     "maks_hentet": "2026-12-23T10:22+00:00",
-    "pameldt": 30
+    "pameldt": 31
    },
    "slutt": "2027-11-13",
    "start": "2027-11-06",
