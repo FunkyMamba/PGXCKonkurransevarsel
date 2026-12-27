@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-27T05:57+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -96,9 +96,9 @@
    "lon": 6.510620558887519,
    "navn": "38th British & Dutch Championship",
    "reg": {
-    "hentet": "2026-12-26T10:15+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 130,
-    "pameldt": 137
+    "pameldt": 140
    },
    "slutt": "2027-09-11",
    "start": "2027-09-04",
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-27T05:57+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -413,7 +413,7 @@
    "navn": "NRW CUP 4.0 Sauerland 2027",
    "reg": {
     "apnet": "2026-12-06T17:58+00:00",
-    "hentet": "2026-12-26T10:15+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 100,
     "pameldt": 132
    },
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-27T05:57+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -705,13 +705,14 @@
    "kategori": "",
    "kilde": "Airtribune",
    "land": "FRA",
-   "lat": null,
-   "lon": null,
+   "lat": 44.41206061277598,
+   "lon": 6.3513528069188805,
    "navn": "SRS France, Montclar 2027",
    "reg": {
-    "hentet": "2026-12-27T05:57+00:00",
+    "apnet": "2026-12-27T13:34+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 120,
-    "pameldt": 0
+    "pameldt": 65
    },
    "slutt": "2027-06-27",
    "start": "2027-06-20",
@@ -726,11 +727,11 @@
    "kategori": "",
    "kilde": "Airtribune",
    "land": "MKD",
-   "lat": null,
-   "lon": null,
+   "lat": 41.36455023542756,
+   "lon": 21.253389645999572,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-27T05:57+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -747,11 +748,11 @@
    "kategori": "",
    "kilde": "Airtribune",
    "land": "FRA",
-   "lat": null,
-   "lon": null,
+   "lat": 43.959308194823706,
+   "lon": 6.510609127351202,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-27T05:57+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -794,7 +795,7 @@
    "navn": "Swiss Cup Flex 1_2027",
    "reg": {
     "apnet": "2026-12-26T10:15+00:00",
-    "hentet": "2026-12-26T10:15+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 120,
     "pameldt": 1
    },
@@ -816,7 +817,7 @@
    "navn": "Swiss League Open Flex 1_2027",
    "reg": {
     "apnet": "2026-12-26T10:15+00:00",
-    "hentet": "2026-12-26T10:15+00:00",
+    "hentet": "2026-12-27T13:34+00:00",
     "maks": 120,
     "pameldt": 1
    },
@@ -921,7 +922,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-27T05:57+00:00",
+    "maks_hentet": "2026-12-27T13:34+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -1064,6 +1065,26 @@
    "start": "2027-05-01",
    "sted": "Winterberg-Elpe",
    "url": "https://civlcomps.org/event/4th-nrw-cup-sauerland-2027"
+  },
+  "civl:Alsace-Vosges-Open-27-COUPE-de-FRANCE": {
+   "deltakere": null,
+   "funnet": "2026-12-27T13:34+00:00",
+   "id": "civl:Alsace-Vosges-Open-27-COUPE-de-FRANCE",
+   "kategori": "Ikke sanksjonert",
+   "kilde": "CIVL",
+   "land": "FRA",
+   "lat": 47.89323425,
+   "lon": 6.98989105,
+   "navn": "Alsace Vosges Open - COUPE de FRANCE",
+   "reg": {
+    "maks": 100,
+    "maks_hentet": "2026-12-27T13:34+00:00",
+    "pameldt": 0
+   },
+   "slutt": "2027-07-04",
+   "start": "2027-06-30",
+   "sted": "Fellering/Oderen",
+   "url": "https://civlcomps.org/event/Alsace-Vosges-Open-27-COUPE-de-FRANCE"
   },
   "civl:CopaDesafioMas7": {
    "deltakere": 70,
@@ -1286,7 +1307,7 @@
    "url": "https://civlcomps.org/event/calaca-fest-2026"
   },
   "civl:campeonato-de-espana-biplaza-sport-y-B-2027": {
-   "deltakere": 101,
+   "deltakere": 102,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:campeonato-de-espana-biplaza-sport-y-B-2027",
    "kategori": "Ikke sanksjonert",
@@ -1298,7 +1319,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-23T10:22+00:00",
-    "pameldt": 101
+    "pameldt": 102
    },
    "slutt": "2027-08-07",
    "start": "2027-08-01",
@@ -1566,6 +1587,26 @@
    "sted": "Corryong",
    "url": "https://civlcomps.org/event/corryong-sports-cup-20272"
   },
+  "civl:coupe-de-france-zivernales-2027-gourdon": {
+   "deltakere": null,
+   "funnet": "2026-12-27T13:34+00:00",
+   "id": "civl:coupe-de-france-zivernales-2027-gourdon",
+   "kategori": "Ikke sanksjonert",
+   "kilde": "CIVL",
+   "land": "FRA",
+   "lat": 43.72260048,
+   "lon": 6.98031459,
+   "navn": "COUPE de FRANCE >>>Zivernales 2027 - Gourdon",
+   "reg": {
+    "maks": 100,
+    "maks_hentet": "2026-12-27T13:34+00:00",
+    "pameldt": 0
+   },
+   "slutt": "2027-03-07",
+   "start": "2027-03-03",
+   "sted": "Gourdon",
+   "url": "https://civlcomps.org/event/coupe-de-france-zivernales-2027-gourdon"
+  },
   "civl:desant-na-drvar-2027": {
    "deltakere": 23,
    "funnet": "2026-12-06T17:58+00:00",
@@ -1742,7 +1783,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-27T05:57+00:00",
+    "maks_hentet": "2026-12-27T13:34+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -2450,7 +2491,7 @@
    "url": "https://civlcomps.org/event/srs-advance-edition-2026-tapalpa-mexico"
   },
   "civl:staufen-cup-2027": {
-   "deltakere": 279,
+   "deltakere": 281,
    "funnet": "2026-10-26T14:58+00:00",
    "id": "civl:staufen-cup-2027",
    "kategori": "Cat 2",
@@ -2462,7 +2503,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-23T10:22+00:00",
-    "pameldt": 279
+    "pameldt": 281
    },
    "slutt": "2027-04-11",
    "start": "2027-04-08",
