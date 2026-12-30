@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-30T20:17+00:00",
+    "hentet": "2026-12-30T23:44+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-30T20:17+00:00",
+    "hentet": "2026-12-30T23:44+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-30T20:17+00:00",
+    "hentet": "2026-12-30T23:44+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -731,7 +731,7 @@
    "lon": 21.253389645999572,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-30T20:17+00:00",
+    "hentet": "2026-12-30T23:44+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -752,7 +752,7 @@
    "lon": 6.510609127351202,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-30T20:17+00:00",
+    "hentet": "2026-12-30T23:44+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -922,7 +922,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-30T20:17+00:00",
+    "maks_hentet": "2026-12-30T23:44+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -1690,7 +1690,7 @@
    "url": "https://civlcomps.org/event/final-stage-of-the-2026-southern-brazilian-championship-jara"
   },
   "civl:flymaster-open-2027": {
-   "deltakere": 201,
+   "deltakere": 202,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:flymaster-open-2027",
    "kategori": "Ikke sanksjonert",
@@ -1702,7 +1702,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-30T20:17+00:00",
-    "pameldt": 201
+    "pameldt": 202
    },
    "slutt": "2027-07-17",
    "start": "2027-07-11",
@@ -1783,7 +1783,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-30T20:17+00:00",
+    "maks_hentet": "2026-12-30T23:44+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -2531,7 +2531,7 @@
    "url": "https://civlcomps.org/event/srs-advance-edition-2026-tapalpa-mexico"
   },
   "civl:staufen-cup-2027": {
-   "deltakere": 290,
+   "deltakere": 291,
    "funnet": "2026-10-26T14:58+00:00",
    "id": "civl:staufen-cup-2027",
    "kategori": "Cat 2",
@@ -2543,7 +2543,7 @@
    "reg": {
     "maks": 130,
     "maks_hentet": "2026-12-30T20:17+00:00",
-    "pameldt": 290
+    "pameldt": 291
    },
    "slutt": "2027-04-11",
    "start": "2027-04-08",
@@ -2632,7 +2632,7 @@
    "url": "https://civlcomps.org/event/test-pg-euro-2028"
   },
   "civl:test-pg-panam-2028": {
-   "deltakere": 37,
+   "deltakere": 38,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:test-pg-panam-2028",
    "kategori": "Ikke sanksjonert",
@@ -2645,7 +2645,7 @@
     "apnet": "2026-12-22T19:25+00:00",
     "maks": 130,
     "maks_hentet": "2026-12-30T20:17+00:00",
-    "pameldt": 37
+    "pameldt": 38
    },
    "slutt": "2027-11-13",
    "start": "2027-11-06",
