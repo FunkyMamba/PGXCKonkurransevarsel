@@ -37,7 +37,7 @@
    "lon": null,
    "navn": "Alepn Cup 2027",
    "reg": {
-    "hentet": "2026-12-29T23:45+00:00",
+    "hentet": "2026-12-30T06:46+00:00",
     "maks": 130,
     "pameldt": 0
    },
@@ -117,7 +117,7 @@
    "lon": -2.364914417266846,
    "navn": "BPCup 2027 Dales Round",
    "reg": {
-    "hentet": "2026-12-29T23:45+00:00",
+    "hentet": "2026-12-30T06:46+00:00",
     "maks": 50,
     "pameldt": 0
    },
@@ -434,7 +434,7 @@
    "lon": 5.833615362644204,
    "navn": "Ozone Chabre Open 2027",
    "reg": {
-    "hentet": "2026-12-29T23:45+00:00",
+    "hentet": "2026-12-30T06:46+00:00",
     "pameldt": 0
    },
    "slutt": "2027-07-02",
@@ -731,7 +731,7 @@
    "lon": 21.253389645999572,
    "navn": "SRS North Macedonia 2027",
    "reg": {
-    "hentet": "2026-12-29T23:45+00:00",
+    "hentet": "2026-12-30T06:46+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -752,7 +752,7 @@
    "lon": 6.510609127351202,
    "navn": "SRS St. Andre Les Alpes 2027",
    "reg": {
-    "hentet": "2026-12-29T23:45+00:00",
+    "hentet": "2026-12-30T06:46+00:00",
     "maks": 120,
     "pameldt": 0
    },
@@ -922,7 +922,7 @@
    "navn": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
    "reg": {
     "maks": null,
-    "maks_hentet": "2026-12-29T23:45+00:00",
+    "maks_hentet": "2026-12-30T06:46+00:00",
     "pameldt": 10
    },
    "slutt": "2027-07-05",
@@ -1608,7 +1608,7 @@
    "url": "https://civlcomps.org/event/coupe-de-france-zivernales-2027-gourdon"
   },
   "civl:desant-na-drvar-2027": {
-   "deltakere": 23,
+   "deltakere": 24,
    "funnet": "2026-12-06T17:58+00:00",
    "id": "civl:desant-na-drvar-2027",
    "kategori": "Ikke sanksjonert",
@@ -1620,7 +1620,7 @@
    "reg": {
     "maks": 80,
     "maks_hentet": "2026-12-28T11:48+00:00",
-    "pameldt": 23
+    "pameldt": 24
    },
    "slutt": "2027-08-21",
    "start": "2027-08-15",
@@ -1783,7 +1783,7 @@
    "reg": {
     "apnet": "2026-11-16T04:53+00:00",
     "maks": null,
-    "maks_hentet": "2026-12-29T23:45+00:00",
+    "maks_hentet": "2026-12-30T06:46+00:00",
     "pameldt": 13
    },
    "slutt": "2027-01-09",
@@ -2632,7 +2632,7 @@
    "url": "https://civlcomps.org/event/test-pg-euro-2028"
   },
   "civl:test-pg-panam-2028": {
-   "deltakere": 36,
+   "deltakere": 37,
    "funnet": "2026-10-19T18:11+00:00",
    "id": "civl:test-pg-panam-2028",
    "kategori": "Ikke sanksjonert",
@@ -2645,7 +2645,7 @@
     "apnet": "2026-12-22T19:25+00:00",
     "maks": 130,
     "maks_hentet": "2026-12-23T10:22+00:00",
-    "pameldt": 36
+    "pameldt": 37
    },
    "slutt": "2027-11-13",
    "start": "2027-11-06",
